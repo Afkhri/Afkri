@@ -1,48 +1,54 @@
+<!--
+Replace: USERNAME, YOUR_EMAIL, YOUR_LINKEDIN.
+Check the repo links in "Featured projects".
+Delete any line you do not want public.
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Hi,%20I'm%20Nat&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Hi%2C%20I%27m%20Nat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20student%20%C2%B7%20Web%20developer&descSize=18&descAlignY=58" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&width=450&lines=Information+Systems+Student;Laravel+%26+React+Developer;Based+in+Padang,+Indonesia" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Building+web+apps+with+Laravel+and+React;Information+Systems+%40+UIN+Imam+Bonjol+Padang;Turning+ideas+into+working+websites" alt="Typing SVG" />
 
 </div>
 
-## 👨‍💻 Tentang Saya
-- 🎓 Mahasiswa Sistem Informasi, UIN Imam Bonjol Padang
-- 🏢 Pernah magang di PT Sigma Cipta Caraka (Telkomsigma), divisi Corporate Information System
-- 🌱 Fokus di web development: Laravel (backend) dan React + Vite (frontend)
-- 📍 Padang, Sumatera Barat
+## About me
 
-## 🚀 Project Pilihan
-| Project | Deskripsi | Stack |
-|---|---|---|
-| [**Renyah Nusantara**](https://github.com/USERNAME/REPO) | E-commerce keripik daun | React, Vite |
-| [**Aedo Hotel**](https://github.com/USERNAME/REPO) | Frontend sistem hotel dengan backend Laravel | React, Laravel API |
-| [**Salero Padang**](https://github.com/USERNAME/REPO) | Panduan kuliner khas Padang | Web |
-| [**ITSM Platform**](https://github.com/USERNAME/REPO) | Platform ticketing & distribusi tiket (project magang) | Laravel |
+- I'm Alfi Khairi, also known as Nat, an Information Systems student at UIN Imam Bonjol Padang.
+- I build web apps with **Laravel** and **React + Vite**.
+- I completed an internship at Telkomsigma in the Corporate Information System division.
+- Based in Padang, West Sumatra, Indonesia.
+- Outside of code: WordPress deployment, food and culinary branding, and graph theory.
 
-## 🛠️ Tech Stack
+## Tech stack
+
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,vite,html,css,wordpress,git,github,vscode" alt="Tech stack" />
 </p>
 
-## 📊 GitHub Stats
+## Featured projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Renyah Nusantara](https://github.com/USERNAME/kripikdaun) | E-commerce site for a keripik (snack) brand | React, Vite |
+| [Salero Padang](https://saleropadang.my.id) | Padang cuisine guide site | HTML, WordPress hosting |
+
+## GitHub stats
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
-## 📫 Kontak
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+## Connect with me
+
 <p>
-  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0ea5e9&height=120&section=footer" alt="Footer" />
